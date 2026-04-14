@@ -1,0 +1,56 @@
+﻿Analyzing attendance_app...
+
+  error - lib\screens\attendance_screen.dart:138:11 - Expected to find ']'. - expected_token
+  error - lib\screens\attendance_screen.dart:139:9 - Expected an identifier. - missing_identifier
+  error - lib\screens\attendance_screen.dart:139:9 - Expected to find ')'. - expected_token
+  error - lib\screens\attendance_screen.dart:140:7 - Expected to find ';'. - expected_token
+  error - lib\screens\attendance_screen.dart:140:8 - Expected an identifier. - missing_identifier
+  error - lib\screens\attendance_screen.dart:140:8 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - lib\screens\attendance_screen.dart:147:13 - Expected to find ';'. - expected_token
+  error - lib\screens\attendance_screen.dart:147:17 - Expected an identifier. - missing_identifier
+  error - lib\screens\attendance_screen.dart:147:17 - Expected to find ';'. - expected_token
+  error - lib\screens\attendance_screen.dart:147:17 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - lib\screens\attendance_screen.dart:148:5 - Expected an identifier. - missing_identifier
+  error - lib\screens\attendance_screen.dart:148:5 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - test\widget_test.dart:16:35 - The name 'MyApp' isn't a class. Try correcting the name to match an existing class. - creation_with_non_type
+warning - lib\screens\attendance_screen.dart:140:8 - Dead code. Try removing the code, or fixing the code before it so that it can be reached. - dead_code
+warning - lib\screens\attendance_screen.dart:141:7 - The label 'floatingActionButton' isn't used. Try removing the label, or using it in either a 'break' or 'continue' statement. - unused_label
+   info - data_loader.dart:8:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - data_loader.dart:29:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - data_loader.dart:43:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - data_loader.dart:64:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - data_loader.dart:66:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - data_loader.dart:68:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:7:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:31:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:43:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:87:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:105:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - firebase_seeder.dart:107:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\main.dart:8:7 - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor. - use_key_in_widget_constructors
+   info - lib\screens\admin_dashboard_screen.dart:7:7 - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor. - use_key_in_widget_constructors
+   info - lib\screens\admin_dashboard_screen.dart:9:3 - Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private. - library_private_types_in_public_api
+   info - lib\screens\admin_dashboard_screen.dart:35:7 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\attendance_screen.dart:10:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\screens\attendance_screen.dart:13:3 - Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private. - library_private_types_in_public_api
+   info - lib\screens\attendance_screen.dart:62:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\attendance_screen.dart:65:21 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\attendance_screen.dart:67:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\attendance_screen.dart:148:6 - Unnecessary empty statement. Try removing the empty statement or restructuring the code. - empty_statements
+   info - lib\screens\dashboard_screen.dart:8:7 - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor. - use_key_in_widget_constructors
+   info - lib\screens\dashboard_screen.dart:10:3 - Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private. - library_private_types_in_public_api
+   info - lib\screens\dashboard_screen.dart:42:9 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\dashboard_screen.dart:52:7 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\login_screen.dart:7:7 - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor. - use_key_in_widget_constructors
+   info - lib\screens\login_screen.dart:9:3 - Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private. - library_private_types_in_public_api
+   info - lib\screens\login_screen.dart:38:9 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\login_screen.dart:58:9 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\screens\login_screen.dart:62:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\services\api_service.dart:26:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\api_service.dart:46:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\api_service.dart:65:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\api_service.dart:82:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\api_service.dart:99:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\api_service.dart:124:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+
+52 issues found.
